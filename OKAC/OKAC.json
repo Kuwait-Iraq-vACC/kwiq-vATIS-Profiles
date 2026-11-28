@@ -1,5 +1,5 @@
 {
-  "name": "OKAC - 09 NOV 2026",
+  "name": "OKAC - 28 NOV 2026",
   "id": "a5af5261-bcc1-4e16-ad9a-43140189fc43",
   "updateUrl": "https://raw.githubusercontent.com/Kuwait-Iraq-vACC/kwiq-vATIS-Profiles/refs/heads/main/OKAC/OKAC.json",
   "updateSerial": 2026110902,
@@ -1967,7 +1967,7 @@
       "useDecimalTerminology": true,
       "atisVoice": {
         "useTextToSpeech": true,
-        "voice": "US Female",
+        "voice": "UK Female",
         "speechRate": 150
       },
       "presets": [
